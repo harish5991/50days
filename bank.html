@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: #fbfbfb;">
+    <div style="text-align: center;">
+        <h1 style="color: rgb(54, 86, 137);">Banking Application</h1>  
+        <h2><strong>Welcome to the Banking Application</strong></h2>    
+    <h2>Banking Operations:</h2>
+    <button id="checkBalance">Check Balance</button>
+    <p id="balanceDisplay"></p>
+    <button id="deposit">Deposit</button>
+    <button id="withdraw">Withdraw</button>
+    <script>
+       let balance=10000;
+         document.getElementById("checkBalance").addEventListener("click", function() {
+              document.getElementById("balanceDisplay").innerText = "Your balance is: $" + balance;
+              alert("Your balance is: $" + balance);
+         });
+         document.getElementById("deposit").addEventListener("click", function() {
+              let amount = parseFloat(prompt("Enter amount to deposit:"));
+              if (isNaN(amount) || amount <= 0) {
+                  alert("Please enter a valid amount to deposit.");
+              } else {
+                  balance += amount;
+                    alert("Deposited ₹" + amount + "\nNew Balance: ₹" + balance);
+                    document.getElementById("balanceDisplay").innerText = "Your new balance is: $" + balance;
+              }
+         });
+         document.getElementById("withdraw").addEventListener("click", function() {
+                let amount = parseFloat(prompt("Enter amount to withdraw:"));
+              if (isNaN(amount) || amount <= 0) {
+                  alert("Please enter a valid amount to withdraw.");
+              } else if (amount > balance) {
+                  alert("Insufficient funds. Your balance is: $" + balance);
+              } else {
+                  balance -= amount;
+                  alert("You have withdrawn: $" + amount+"\nNew Balance: $" + balance);
+                  document.getElementById("balanceDisplay").innerText = "Your new balance is: $" + balance;
+                }
+         }); 
+       </script>
+       <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #f7f8f5;
+        }
+        h1, h2 {
+            color: rgb(54, 86, 137);
+        }
+        button {
+            size: 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+            border: 2px solid rgb(54, 86, 137);
+            border-radius: 5px;
+            background-color: white;
+            color: rgb(54, 86, 137);
+            cursor: pointer;
+        }
+        button:hover#checkBalance,
+        button:hover#deposit,
+        button:hover#withdraw {
+            color: white;
+            border-color: white;
+            background-color: rgb(54, 86, 137);
+            border-radius: 5px;
+        }
+        p {
+            font-size: 18px;
+        }
+       </style>
+     </div>  
+</body>
+</html>

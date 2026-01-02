@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: blue;" id="body1">
+    <h1 id="Heading1">Activity</h1>
+    <p class="Paragraph1">Para1</p>
+    <p class="Paragraph2">Para2</p>
+    <button type="submit" onclick="fun()">Click Me</button>
+    <!--<script src="./Function.JS"></script>-->
+    <script>
+        let fun = function()
+        {
+        const heading=document.getElementById("Heading1")
+        heading.innerHTML="50DAYS CODE";
+        const paragraph=document.getElementsByClassName("Paragraph2");
+        paragraph[0].innerHTML="WELCOME TO 50DAYS CODE! ";
+        const body=document.getElementById("body1");
+        body.style.backgroundColor="red";
+        }
+    </script>
+</body>
+</html>

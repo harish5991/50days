@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Events</title>
+</head>
+
+<body>
+    <div class="section">
+        <form id="myform">
+            <input type="text" placeholder="enter">
+            <button type="submit">submit</button>
+            <h1>Key Events Example</h1>
+            <p>Press any key on your keyboard to see the event in action.</p>
+            <p id="myElement">Hover over me</p>
+            <button id="myButton">Click Me</button>
+            <input type="text" id="keydown" placeholder="Type here..." />
+            <input type="text" id="keyup" placeholder="Type here..." />
+            <h2>Focus Event</h2>
+            <input type="text" id="focusInput" placeholder="Click here to focus" />
+            <input type="text" id="blurInput" placeholder="Click here to blur" />
+            <focus id="focusEvent"></focus>
+            <focus id="blurEvent"></focus>
+            <select id="select1">
+                <option value="default">Select an option</option>
+                <option value="banana">banana</option>
+                <option value="apple">apple</option>
+                <option value="mango">mango</option>
+                <input type="text" id="display">
+                <p id="out"></p>
+            </select>
+        </form>
+    </div>
+    <script>
+        document.getElementById("myButton").addEventListener("click", function () {
+            alert("button was clicked!");
+        });
+        document.getElementById("myElement").addEventListener("mouseover", function () {
+            this.style.color = "orange";
+        });
+        document.getElementById("myElement").addEventListener("mouseout", function () {
+            this.style.color = "red";
+        });
+        document.getElementById("keydown").addEventListener("keydown", function (event) {
+            console.log("You pressed: " + event.key);
+        });
+        document.getElementById("keyup").addEventListener("keyup", function (event) {
+            console.log("You released: " + event.key);
+        });
+        document.getElementById("focusInput").addEventListener("focus", function () {
+            this.style.backgroundColor = "lightblue";
+            console.log("Input focused!");
+        });
+        document.getElementById("blurInput").addEventListener("blur", function () {
+            this.style.backgroundColor = "black";
+            console.log("Input blurred!");
+        });
+        document.getElementById("select1").addEventListener("change", function () {
+            alert("You selected: " + this.value);
+        });
+        document.getElementById("myform").addEventListener("submit", function (event) {
+            event.preventDefault();
+            alert("form submitted!");
+        });
+        document.getElementById("display").addEventListener("input", function () {
+            document.getElementById("out").innerHTML = this.value
+        });
+        document.getElementById("out").addEventListener("dblclick", function () {
+            this.style.color = "blue";
+        });
+    </script>
+</body>
+
+</html>

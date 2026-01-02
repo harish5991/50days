@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login Form</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+            color: #333;
+            font-size: 16px;
+            line-height: 1.5;
+            
+        }
+
+        form {
+            background-color: #e7eded;
+            padding: 30px 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 360px;
+        }
+
+        h2 {
+            margin-top: 0;
+            margin-bottom: 25px;
+            font-weight: 700;
+            color: #0e0f0e;
+            text-align: center;
+            font-size: 28px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px 12px;
+            margin-bottom: 18px;
+            border: 1.5px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+        }
+
+        input[type="text"]:focus,
+        input[type="password"]:focus {
+            outline: none;
+            border-color: #007bff;
+            box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px 0;
+            background-color: #007bff;
+            color: #fff;
+            font-size: 16px;
+            font-weight: 700;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        h5 {
+            margin-top: 20px;
+            text-align: center;
+            font-weight: 400;
+            font-size: 14px;
+            color: #555;
+        }
+
+        h5 a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        h5 a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <form action="https://www.apple.com/in/safari/" method="post">
+        <h2>Login</h2>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username" required />
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required />
+
+        <button type="submit" name="submit">Login</button>
+
+        <h5>Don't have an account? <a href="http://127.0.0.1:5500/signup1.html">Sign Up</a></h5>
+    </form>
+</body>
+</html>

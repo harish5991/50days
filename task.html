@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="display">
+    <p id="out"></p>
+    <script>
+        document.getElementById("display").addEventListener("input",function(){
+         document.getElementById("out").innerHTML=this.value
+         });
+        document.getElementById("out").addEventListener("dblclick",function(){
+            this.style.color="blue";
+            });
+            document.getElementById("display").addEventListener("focus", function() {
+                this.style.backgroundColor = "orange";
+            });
+            document.getElementById("out").addEventListener("dblclick",function(){
+                alert("hi");
+            });
+            document.getElementById("display").addEventListener("blur", function() {
+                this.style.backgroundColor="lightblue";
+                        });
+    </script>
+</body>
+</html>
